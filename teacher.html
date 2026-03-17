@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vista del Profesor — Clase 1 de Inglés</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-light: #818cf8;
+      --primary-dark: #3730a3;
+      --success: #10b981;
+      --bg-light: #f8fafc;
+      --bg-card: #ffffff;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      padding: 20px;
+    }
+    .container { max-width: 1000px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+    .header h1 { font-size: 1.6rem; margin-bottom: 8px; }
+    .header p { opacity: 0.9; font-size: 0.95rem; }
+    .controls {
+      display: flex;
+      gap: 12px;
+      margin: 20px 0;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+    .btn-danger { background: #ef4444; }
+    .btn-danger:hover { background: #dc2626; }
+    .btn-secondary { background: #64748b; }
+    .box {
+      background: var(--bg-card);
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 20px;
+    }
+    .box h2 {
+      color: var(--primary-dark);
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td {
+      border: 1px solid #e2e8f0;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--primary);
+      color: white;
+      font-weight: 600;
+    }
+    tr:hover td { background: #f8fafc; }
+    pre {
+      white-space: pre-wrap;
+      font-size: 0.85rem;
+      background: #f1f5f9;
+      padding: 8px;
+      border-radius: 6px;
+      margin-top: 8px;
+    }
+    .photo-preview {
+      max-width: 200px;
+      border-radius: 8px;
+      margin-top: 8px;
+      box-shadow: var(--shadow-md);
+    }
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-muted);
+    }
+    .empty-state h3 { margin-bottom: 12px; color: var(--text-dark); }
+    .meta {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 20px;
+    }
+    .answer-text { font-weight: 500; color: var(--primary); }
+    .note-label { color: var(--success); font-weight: 600; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>👨‍🏫 Vista del Profesor</h1>
+      <p>Respuestas guardadas de los estudiantes — Clase 1 de Inglés</p>
+    </div>
+
+    <div class="controls">
+      <button id="refresh" class="btn">🔄 Refrescar</button>
+      <button id="export" class="btn btn-secondary">📥 Exportar JSON</button>
+      <button id="clear" class="btn btn-danger">🗑️ Borrar todo</button>
+      <a href="index.html" class="btn">← Volver a la clase</a>
+    </div>
+
+    <div id="content"></div>
+  </div>
+
+  <script>
+    const KEY = 'clase1_answers_v1';
+    
+    function load() {
+      try { return JSON.parse(localStorage.getItem(KEY) || '{}'); }
+      catch(e) { return {}; }
+    }
+    
+    function render() {
+      const store = load();
+      const c = document.getElementById('content');
+      c.innerHTML = '';
+      
+      if (!store.slides || Object.keys(store.slides).length === 0) {
+        c.innerHTML = `
+          <div class="box empty-state">
+            <h3>📭 No hay respuestas registradas</h3>
+            <p>Las respuestas de los estudiantes aparecerán aquí cuando completen los ejercicios.</p>
+          </div>
+        `;
+        return;
+      }
+      
+      Object.keys(store.slides).sort((a,b) => parseInt(a) - parseInt(b)).forEach(si => {
+        const slide = store.slides[si];
+        const el = document.createElement('div');
+        el.className = 'box';
+        el.innerHTML = `<h2>📋 Diapositiva ${si}</h2>`;
+        
+        const table = document.createElement('table');
+        const thead = document.createElement('thead');
+        thead.innerHTML = '<tr><th style="width:80px">ID</th><th>Respuesta</th><th style="width:150px">Actualizado</th></tr>';
+        table.appendChild(thead);
+        
+        const tbody = document.createElement('tbody');
+        Object.keys(slide.questions || {}).forEach(qid => {
+          const q = slide.questions[qid];
+          const tr = document.createElement('tr');
+          
+          let contentHtml = '';
+          if (q.answer) {
+            contentHtml += `<div class="answer-text">${q.answer}</div>`;
+          }
+          if (q.note) {
+            contentHtml += `<div class="note-label">📝 Nota:</div><pre>${q.note}</pre>`;
+          }
+          if (q.photo) {
+            contentHtml += `<div class="note-label">📷 Foto:</div><a href="${q.photo}" download="foto-${qid}.png"><img src="${q.photo}" class="photo-preview"></a>`;
+          }
+          if (!contentHtml) contentHtml = '<span style="color:#94a3b8">Sin respuesta</span>';
+          
+          const date = q.updatedAt ? new Date(q.updatedAt).toLocaleString('es-MX') : '—';
+          tr.innerHTML = `<td><code>${qid}</code></td><td>${contentHtml}</td><td>${date}</td>`;
+          tbody.appendChild(tr);
+        });
+        
+        table.appendChild(tbody);
+        el.appendChild(table);
+        c.appendChild(el);
+      });
+      
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.textContent = 'Última actualización general: ' + (store.updatedAt ? new Date(store.updatedAt).toLocaleString('es-MX') : '—');
+      c.appendChild(meta);
+    }
+    
+    document.getElementById('refresh').addEventListener('click', () => {
+      render();
+      alert('✓ Datos actualizados');
+    });
+    
+    document.getElementById('clear').addEventListener('click', () => {
+      if (confirm('¿Seguro que deseas borrar TODAS las respuestas guardadas?')) {
+        localStorage.removeItem(KEY);
+        render();
+      }
+    });
+    
+    document.getElementById('export').addEventListener('click', () => {
+      const data = localStorage.getItem(KEY) || '{}';
+      const blob = new Blob([data], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'respuestas-clase1-' + new Date().toISOString().split('T')[0] + '.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+    
+    render();
+  </script>
+</body>
+</html>

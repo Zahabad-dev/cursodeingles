@@ -1,0 +1,764 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clase 1 de Inglés: Desde Cero</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <h1>&#127468;&#127463; Clase 1 de Inglés: Desde Cero</h1>
+      <p class="subtitle">Aprende inglés paso a paso  Guía en español con ejemplos prácticos</p>
+      <div class="header-actions">
+        <a class="btn" href="lista-verbo.pdf" target="_blank">&#128196; Ver lista de verbos (PDF)</a>
+        <a class="btn btn-secondary" href="teacher.html" target="_blank">&#128104;&#8205;&#127979; Vista del profesor</a>
+      </div>
+    </header>
+
+    <main class="carousel" id="carousel">
+
+      <!-- Slide 1: Portada -->
+      <section class="slide active" data-index="1">
+        <div class="card portada-card">
+          <div class="portada-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"/></svg>
+          </div>
+          <h2>Aprende Inglés Desde Cero</h2>
+          <p class="lead">En esta clase aprenderás los fundamentos del inglés de forma simple y práctica</p>
+          <button class="btn btn-accent" data-action="next">&#128640; Comenzar clase</button>
+        </div>
+      </section>
+
+      <!-- Slide 2: Objetivo -->
+      <section class="slide" data-index="2">
+        <div class="card">
+          <h2><span class="emoji">&#127919;</span> Objetivos de la Clase</h2>
+          <p>Al finalizar esta clase serás capaz de:</p>
+          <ul class="bullets">
+            <li>Entender la estructura básica del inglés</li>
+            <li>Identificar los 9 tipos de palabras principales</li>
+            <li>Formar oraciones simples en inglés</li>
+            <li>Usar el verbo "to be" con confianza en afirmativo, negativo y preguntas</li>
+            <li>Conjugar verbos en Presente Simple</li>
+            <li>Hacer preguntas con Do/Does y responderlas</li>
+          </ul>
+          <div class="tip">
+            <strong>&#128161; Consejo:</strong> No te preocupes si al principio parece difícil. ¡Con práctica todo se vuelve natural!
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 3: Como funciona -->
+      <section class="slide" data-index="3">
+        <div class="card">
+          <h2><span class="emoji">&#129521;</span> ¿Cómo funciona el inglés?</h2>
+          <p>Piensa en el inglés como un juego de <strong>LEGO</strong>: las palabras son piezas que se combinan para formar oraciones. Cada pieza tiene una función específica.</p>
+          <div class="example">
+            <strong>&#128221; Ejemplo:</strong><br>
+            <code>I</code> (sujeto) + <code>eat</code> (verbo) + <code>pizza</code> (objeto) = <em>"I eat pizza"</em>  Yo como pizza
+          </div>
+          <div class="example-box">
+            <strong>&#128273; Fórmula básica:</strong> SUJETO + VERBO + COMPLEMENTO<br>
+            <em>¿Quién? + ¿Qué hace? + ¿Qué / Dónde / Cómo?</em>
+          </div>
+          <div class="tip">
+            <strong>&#128161; Diferencia clave:</strong> En español podemos decir "Como pizza" (sin sujeto). En inglés <strong>siempre</strong> es necesario el sujeto: "I eat pizza".
+          </div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>¿Cuál es la fórmula básica de una oración? <input data-answer="sujeto verbo complemento|sujeto + verbo + complemento" class="short-input" placeholder="escribe aquí"></li>
+              <li>Identifica las 3 partes: <em>"She drinks water"</em>  <input class="short-input" placeholder="sujeto, verbo, objeto"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Tipos de palabras -->
+      <section class="slide" data-index="4">
+        <div class="card">
+          <h2><span class="emoji">&#128218;</span> Los 9 Tipos de Palabras</h2>
+          <p>En inglés existen 9 categorías principales de palabras (parts of speech). Cada una tiene un rol en la oración:</p>
+          <div class="grid">
+            <div class="grid-item"><span class="icon">&#128100;</span><strong>Sustantivo</strong><p>Persona, lugar, cosa</p></div>
+            <div class="grid-item"><span class="icon">&#127939;</span><strong>Verbo</strong><p>Acción o estado</p></div>
+            <div class="grid-item"><span class="icon">&#127912;</span><strong>Adjetivo</strong><p>Describe al sustantivo</p></div>
+            <div class="grid-item"><span class="icon">&#9889;</span><strong>Adverbio</strong><p>Cómo ocurre algo</p></div>
+            <div class="grid-item"><span class="icon">&#128260;</span><strong>Pronombre</strong><p>Reemplaza sustantivos</p></div>
+            <div class="grid-item"><span class="icon">&#128205;</span><strong>Preposición</strong><p>Indica posición/relación</p></div>
+            <div class="grid-item"><span class="icon">&#128279;</span><strong>Conjunción</strong><p>Une palabras/ideas</p></div>
+            <div class="grid-item"><span class="icon">&#128558;</span><strong>Interjección</strong><p>Expresa emoción</p></div>
+            <div class="grid-item"><span class="icon">&#128206;</span><strong>Artículo</strong><p>Acompaña al sustantivo</p></div>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 5: Sustantivo -->
+      <section class="slide" data-index="5">
+        <div class="card">
+          <h2><span class="emoji">&#128100;</span> Sustantivo (Noun)</h2>
+          <p>Un <strong>sustantivo</strong> es una palabra que nombra a una persona, lugar, cosa o idea. Puede ser concreto (dog, car) o abstracto (love, freedom).</p>
+          <table class="vocab-table">
+            <tr><th>Inglés</th><th>Español</th><th>Tipo</th></tr>
+            <tr><td class="english">dog</td><td>perro</td><td>animal</td></tr>
+            <tr><td class="english">house</td><td>casa</td><td>lugar</td></tr>
+            <tr><td class="english">teacher</td><td>maestro/a</td><td>persona</td></tr>
+            <tr><td class="english">love</td><td>amor</td><td>idea abstracta</td></tr>
+            <tr><td class="english">car</td><td>auto</td><td>cosa</td></tr>
+            <tr><td class="english">Mexico</td><td>México</td><td>lugar propio</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Plural:</strong> La mayoría añade <strong>-s</strong> (dog  dogs), pero hay irregulares: man  men, child  children.</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>¿Cuál es el sustantivo? <em>dog, run, happy</em>  <input data-answer="dog" class="short-input" placeholder="respuesta"></li>
+              <li>Plural de "dog"  <input data-answer="dogs" class="short-input" placeholder="respuesta"></li>
+              <li>Traduce "casa" al inglés  <input data-answer="house" class="short-input" placeholder="respuesta"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 6: Verbo -->
+      <section class="slide" data-index="6">
+        <div class="card">
+          <h2><span class="emoji">&#127939;</span> Verbo (Verb)</h2>
+          <p>Un <strong>verbo</strong> expresa una acción (lo que haces) o un estado (cómo estás). Es el elemento más importante de la oración.</p>
+          <table class="vocab-table">
+            <tr><th>Inglés</th><th>Español</th><th>Ejemplo</th></tr>
+            <tr><td class="english">eat</td><td>comer</td><td>I eat tacos</td></tr>
+            <tr><td class="english">run</td><td>correr</td><td>She runs fast</td></tr>
+            <tr><td class="english">study</td><td>estudiar</td><td>We study English</td></tr>
+            <tr><td class="english">sleep</td><td>dormir</td><td>He sleeps well</td></tr>
+            <tr><td class="english">work</td><td>trabajar</td><td>They work hard</td></tr>
+            <tr><td class="english">be</td><td>ser / estar</td><td>I am happy</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Recuerda:</strong> El verbo es el corazón de la oración. Sin verbo, no hay acción ni significado completo.</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>¿Cuál es el verbo? <em>eat, dog, big</em>  <input data-answer="eat" class="short-input" placeholder="respuesta"></li>
+              <li>Completa: I ___ tacos  <input data-answer="eat" class="short-input" placeholder="verbo"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 7: Adjetivo -->
+      <section class="slide" data-index="7">
+        <div class="card">
+          <h2><span class="emoji">&#127912;</span> Adjetivo (Adjective)</h2>
+          <p>Un <strong>adjetivo</strong> describe cómo es algo o alguien. En inglés, el adjetivo va <strong>ANTES</strong> del sustantivo (al revés que en español).</p>
+          <table class="vocab-table">
+            <tr><th>Inglés</th><th>Español</th><th>Ejemplo</th></tr>
+            <tr><td class="english">big</td><td>grande</td><td>a <strong>big</strong> dog  un perro grande</td></tr>
+            <tr><td class="english">small</td><td>pequeño</td><td>a <strong>small</strong> cat</td></tr>
+            <tr><td class="english">happy</td><td>feliz</td><td>a <strong>happy</strong> person</td></tr>
+            <tr><td class="english">fast</td><td>rápido</td><td>a <strong>fast</strong> car</td></tr>
+            <tr><td class="english">beautiful</td><td>hermoso/a</td><td>a <strong>beautiful</strong> house</td></tr>
+            <tr><td class="english">cold</td><td>frío</td><td>a <strong>cold</strong> day</td></tr>
+          </table>
+          <div class="example"><strong>&#128221; Orden:</strong> Adjetivo + Sustantivo  <em>big dog</em> &#10004; / <em>dog big</em> &#10008;</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>¿Cuál describe tamaño? <em>big, happy, fast</em>  <input data-answer="big" class="short-input" placeholder="respuesta"></li>
+              <li>Completa: ___ dog (un perro grande)  <input data-answer="big" class="short-input" placeholder="adjetivo"></li>
+              <li>Traduce "hermoso" al inglés  <input data-answer="beautiful" class="short-input" placeholder="respuesta"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 8: Adverbio -->
+      <section class="slide" data-index="8">
+        <div class="card">
+          <h2><span class="emoji">&#9889;</span> Adverbio (Adverb)</h2>
+          <p>Un <strong>adverbio</strong> describe CÓMO, CUÁNDO o CON QUÉ FRECUENCIA ocurre una acción. Muchos terminan en <strong>-ly</strong> (equivalente a "-mente" en español).</p>
+          <table class="vocab-table">
+            <tr><th>Inglés</th><th>Español</th><th>Ejemplo</th></tr>
+            <tr><td class="english">fast</td><td>rápido</td><td>He runs <strong>fast</strong></td></tr>
+            <tr><td class="english">slowly</td><td>lentamente</td><td>She walks <strong>slowly</strong></td></tr>
+            <tr><td class="english">very</td><td>muy</td><td>I am <strong>very</strong> happy</td></tr>
+            <tr><td class="english">always</td><td>siempre</td><td>I <strong>always</strong> study</td></tr>
+            <tr><td class="english">never</td><td>nunca</td><td>He <strong>never</strong> sleeps late</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Truco:</strong> Adjetivo  Adverbio: quick  quick<strong>ly</strong>, slow  slow<strong>ly</strong>, careful  careful<strong>ly</strong></div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>Completa: She runs ___ (rápido)  <input data-answer="fast" class="short-input" placeholder="adverbio"></li>
+              <li>Adverbio de "slow"  <input data-answer="slowly" class="short-input" placeholder="respuesta"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 9: Pronombre -->
+      <section class="slide" data-index="9">
+        <div class="card">
+          <h2><span class="emoji">&#128260;</span> Pronombre (Pronoun)</h2>
+          <p>Un <strong>pronombre</strong> reemplaza al sustantivo para no repetirlo. Son los <em>sujetos</em> de la oración.</p>
+          <div class="pronoun-grid">
+            <div class="pronoun-item"><span class="english">I</span><span class="spanish">yo</span></div>
+            <div class="pronoun-item"><span class="english">You</span><span class="spanish">tú / usted</span></div>
+            <div class="pronoun-item"><span class="english">He</span><span class="spanish">él</span></div>
+            <div class="pronoun-item"><span class="english">She</span><span class="spanish">ella</span></div>
+            <div class="pronoun-item"><span class="english">It</span><span class="spanish">eso/esa (cosas y animales)</span></div>
+            <div class="pronoun-item"><span class="english">We</span><span class="spanish">nosotros/as</span></div>
+            <div class="pronoun-item"><span class="english">They</span><span class="spanish">ellos/ellas</span></div>
+          </div>
+          <div class="example"><strong>&#128221; Ejemplo:</strong> "María is a teacher"  "<strong>She</strong> is a teacher" (evitamos repetir "María")</div>
+          <div class="tip"><strong>&#128161; Nota:</strong> En inglés NO existe diferencia entre "tú" y "usted"  ambos son <strong>You</strong>.</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>Erik is a teacher  ___ is a teacher  <input data-answer="he" class="short-input" placeholder="pronombre"></li>
+              <li>___ am happy (yo)  <input data-answer="i" class="short-input" placeholder="pronombre"></li>
+              <li>Laura and Pedro study  ___ study  <input data-answer="they" class="short-input" placeholder="pronombre"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 10: Preposicion -->
+      <section class="slide" data-index="10">
+        <div class="card">
+          <h2><span class="emoji">&#128205;</span> Preposición (Preposition)</h2>
+          <p>Una <strong>preposición</strong> indica posición, dirección, tiempo o relación entre elementos.</p>
+          <table class="vocab-table">
+            <tr><th>Inglés</th><th>Español</th><th>Ejemplo</th></tr>
+            <tr><td class="english">in</td><td>en, dentro de</td><td>The ball is <strong>in</strong> the box</td></tr>
+            <tr><td class="english">on</td><td>sobre, encima de</td><td>The book is <strong>on</strong> the table</td></tr>
+            <tr><td class="english">under</td><td>debajo de</td><td>The cat is <strong>under</strong> the bed</td></tr>
+            <tr><td class="english">next to</td><td>al lado de</td><td>I sit <strong>next to</strong> you</td></tr>
+            <tr><td class="english">at</td><td>en (un punto)</td><td>I am <strong>at</strong> school</td></tr>
+            <tr><td class="english">from</td><td>de, desde</td><td>I am <strong>from</strong> Mexico</td></tr>
+          </table>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>The book is ___ the table (sobre)  <input data-answer="on" class="short-input" placeholder="preposición"></li>
+              <li>The cat is ___ the bed (debajo)  <input data-answer="under" class="short-input" placeholder="preposición"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 11: Conjuncion, Interjeccion -->
+      <section class="slide" data-index="11">
+        <div class="card">
+          <h2><span class="emoji">&#128279;</span> Conjunción e <span class="emoji">&#128558;</span> Interjección</h2>
+          <p><strong>Conjunción:</strong> une palabras, frases u oraciones.</p>
+          <table class="vocab-table">
+            <tr><th>Inglés</th><th>Español</th><th>Ejemplo</th></tr>
+            <tr><td class="english">and</td><td>y</td><td>I like pizza <strong>and</strong> tacos</td></tr>
+            <tr><td class="english">but</td><td>pero</td><td>I'm tired <strong>but</strong> happy</td></tr>
+            <tr><td class="english">or</td><td>o</td><td>Coffee <strong>or</strong> tea?</td></tr>
+            <tr><td class="english">because</td><td>porque</td><td>I study <strong>because</strong> I want to learn</td></tr>
+            <tr><td class="english">so</td><td>entonces/así que</td><td>I'm hungry, <strong>so</strong> I eat</td></tr>
+          </table>
+          <div class="example-box"><strong>Interjección - Palabras de emoción:</strong><br>Wow! (¡guau!)  Oh no!  Hey! (¡oye!)  Oops! (¡ups!)  Yay! (¡yuju!)</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>I like pizza ___ tacos (y)  <input data-answer="and" class="short-input" placeholder="conjunción"></li>
+              <li>I'm tired ___ happy (pero)  <input data-answer="but" class="short-input" placeholder="conjunción"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 12: Articulos -->
+      <section class="slide" data-index="12">
+        <div class="card">
+          <h2><span class="emoji">&#128206;</span> Artículos: A, An, The</h2>
+          <p>Los artículos acompañan a los sustantivos. En inglés hay solo 3 y son muy fáciles de aprender.</p>
+          <table class="vocab-table">
+            <tr><th>Artículo</th><th>Cuándo usarlo</th><th>Ejemplo</th></tr>
+            <tr><td class="english">a</td><td>Antes de consonante (1 cosa)</td><td><strong>a</strong> dog, <strong>a</strong> car, <strong>a</strong> book</td></tr>
+            <tr><td class="english">an</td><td>Antes de vocal A,E,I,O,U (1 cosa)</td><td><strong>an</strong> apple, <strong>an</strong> orange, <strong>an</strong> idea</td></tr>
+            <tr><td class="english">the</td><td>Algo específico (ya conocido)</td><td><strong>the</strong> book on my desk</td></tr>
+          </table>
+          <div class="example">
+            <strong>&#128221; Diferencia:</strong> "I have <strong>a</strong> cat" (un gato, cualquiera) vs "I love <strong>the</strong> cat" (ese gato específico)
+          </div>
+          <div class="tip"><strong>&#128161; Regla fácil:</strong> ¿La siguiente palabra empieza con A, E, I, O, U?  usa <strong>an</strong>. Si empieza con consonante  usa <strong>a</strong>.</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>___ apple  <input data-answer="an" class="short-input" placeholder="a / an"></li>
+              <li>___ dog  <input data-answer="a" class="short-input" placeholder="a / an"></li>
+              <li>___ elephant  <input data-answer="an" class="short-input" placeholder="a / an"></li>
+              <li>___ umbrella  <input data-answer="an" class="short-input" placeholder="a / an"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 13: Estructura de oracion -->
+      <section class="slide" data-index="13">
+        <div class="card">
+          <h2><span class="emoji">&#129300;</span> Estructura de la Oración</h2>
+          <p>En inglés la estructura es más rígida que en español. No podemos cambiar el orden de las palabras libremente.</p>
+          <div class="example-box">
+            <strong>Fórmula:</strong> SUJETO + VERBO + OBJETO/COMPLEMENTO<br>
+            <em>(Quién) + (hace qué) + (a qué / dónde / cómo)</em>
+          </div>
+          <table class="vocab-table">
+            <tr><th>Español</th><th>Inglés</th><th>Estructura</th></tr>
+            <tr><td>Yo como pizza</td><td class="english">I eat pizza</td><td>I (S) + eat (V) + pizza (O)</td></tr>
+            <tr><td>Ella bebe agua</td><td class="english">She drinks water</td><td>She (S) + drinks (V) + water (O)</td></tr>
+            <tr><td>Ellos estudian inglés</td><td class="english">They study English</td><td>They (S) + study (V) + English (O)</td></tr>
+            <tr><td>Nosotros vivimos en México</td><td class="english">We live in Mexico</td><td>We (S) + live (V) + in Mexico (C)</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Importante:</strong> En inglés SIEMPRE necesitas el sujeto. "Como pizza"  "I eat pizza" (No puedes decir solo "eat pizza").</div>
+          <div class="exercises">
+            <h3>Ejercicios  Ordena las palabras</h3>
+            <ol>
+              <li>eat / I / pizza  <input data-answer="i eat pizza" class="short-input" placeholder="oración completa"></li>
+              <li>studies / She / English  <input data-answer="she studies english" class="short-input" placeholder="oración completa"></li>
+              <li>in / live / Mexico / We  <input data-answer="we live in mexico" class="short-input" placeholder="oración completa"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 14: Contrastes ES-EN -->
+      <section class="slide" data-index="14">
+        <div class="card">
+          <h2><span class="emoji">&#128258;</span> Español vs Inglés: Diferencias Clave</h2>
+          <p>Entender estas diferencias te ayudará a evitar errores muy comunes:</p>
+          <table class="vocab-table">
+            <tr><th>En español</th><th>En inglés</th><th>Diferencia</th></tr>
+            <tr><td>Soy feliz</td><td class="english">I am happy</td><td>Siempre necesita sujeto "I"</td></tr>
+            <tr><td>Perro grande</td><td class="english">big dog</td><td>Adjetivo va ANTES</td></tr>
+            <tr><td>Tengo 20 años</td><td class="english">I am 20 years old</td><td>Se usa "to be", no "to have"</td></tr>
+            <tr><td>Tengo hambre</td><td class="english">I am hungry</td><td>Se usa "to be", no "to have"</td></tr>
+            <tr><td>Hace calor</td><td class="english">It is hot</td><td>"It" refiere al clima</td></tr>
+          </table>
+          <div class="example">
+            <strong>&#9888; Error común:</strong> "I have hungry" &#10008;  "I am hungry" &#10004;<br>
+            "I have 20 years" &#10008;  "I am 20 years old" &#10004;
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- ===================== TO BE ===================== -->
+
+      <!-- Slide 15: To Be - Intro -->
+      <section class="slide" data-index="15">
+        <div class="card">
+          <h2><span class="emoji">&#127775;</span> El Verbo "To Be"  Ser y Estar</h2>
+          <p>El verbo <strong>"to be"</strong> es el verbo más importante del inglés. Equivale a <strong>"ser"</strong> y <strong>"estar"</strong> en español.</p>
+          <div class="example-box">
+            <strong>Usos principales:</strong><br>
+            &#128308; <strong>Identidad:</strong> I am a student. (Soy estudiante.)<br>
+            &#128993; <strong>Características:</strong> She is tall. (Ella es alta.)<br>
+            &#128994; <strong>Estado actual:</strong> We are tired. (Estamos cansados.)<br>
+            &#128309; <strong>Origen:</strong> He is from Mexico. (Él es de México.)<br>
+            &#128992; <strong>Ubicación:</strong> The keys are on the table. (Las llaves están en la mesa.)
+          </div>
+          <div class="tip"><strong>&#128161; Clave:</strong> "To be" cambia según el sujeto: I <strong>am</strong>, You <strong>are</strong>, He/She/It <strong>is</strong>. Aprenderás todas las formas en los siguientes slides.</div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 16: To Be - Conjugacion afirmativa -->
+      <section class="slide" data-index="16">
+        <div class="card">
+          <h2><span class="emoji">&#9989;</span> To Be  Forma Afirmativa</h2>
+          <p>Memoriza estas conjugaciones. Son la base de cientos de oraciones en inglés:</p>
+          <table class="vocab-table">
+            <tr><th>Pronombre</th><th>To Be</th><th>Español</th><th>Ejemplo</th></tr>
+            <tr><td class="english">I</td><td class="english" style="color:var(--primary);font-weight:700">am</td><td>soy / estoy</td><td class="english">I am happy</td></tr>
+            <tr><td class="english">You</td><td class="english" style="color:var(--primary);font-weight:700">are</td><td>eres / estás</td><td class="english">You are my friend</td></tr>
+            <tr><td class="english">He</td><td class="english" style="color:var(--success);font-weight:700">is</td><td>él es / está</td><td class="english">He is a doctor</td></tr>
+            <tr><td class="english">She</td><td class="english" style="color:var(--success);font-weight:700">is</td><td>ella es / está</td><td class="english">She is beautiful</td></tr>
+            <tr><td class="english">It</td><td class="english" style="color:var(--success);font-weight:700">is</td><td>es / está (cosas)</td><td class="english">It is cold today</td></tr>
+            <tr><td class="english">We</td><td class="english" style="color:var(--accent);font-weight:700">are</td><td>somos / estamos</td><td class="english">We are students</td></tr>
+            <tr><td class="english">They</td><td class="english" style="color:var(--accent);font-weight:700">are</td><td>son / están</td><td class="english">They are at school</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Patrón:</strong> Solo I  <strong>am</strong> | He, She, It  <strong>is</strong> | You, We, They  <strong>are</strong></div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>I ___ a student  <input data-answer="am" class="short-input" placeholder="am/is/are"></li>
+              <li>She ___ beautiful  <input data-answer="is" class="short-input" placeholder="am/is/are"></li>
+              <li>They ___ at school  <input data-answer="are" class="short-input" placeholder="am/is/are"></li>
+              <li>We ___ tired  <input data-answer="are" class="short-input" placeholder="am/is/are"></li>
+              <li>It ___ cold  <input data-answer="is" class="short-input" placeholder="am/is/are"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 17: To Be - Contracciones -->
+      <section class="slide" data-index="17">
+        <div class="card">
+          <h2><span class="emoji">&#9889;</span> To Be  Contracciones</h2>
+          <p>En inglés hablado y escrito informal se usan <strong>contracciones</strong>: unimos el pronombre y el verbo con un apóstrofo (').</p>
+          <table class="vocab-table">
+            <tr><th>Forma completa</th><th>Contracción</th><th>Ejemplo</th></tr>
+            <tr><td class="english">I am</td><td class="english" style="color:var(--primary);font-weight:700">I'm</td><td class="english">I'm happy</td></tr>
+            <tr><td class="english">You are</td><td class="english" style="color:var(--primary);font-weight:700">You're</td><td class="english">You're my friend</td></tr>
+            <tr><td class="english">He is</td><td class="english" style="color:var(--success);font-weight:700">He's</td><td class="english">He's a doctor</td></tr>
+            <tr><td class="english">She is</td><td class="english" style="color:var(--success);font-weight:700">She's</td><td class="english">She's at home</td></tr>
+            <tr><td class="english">It is</td><td class="english" style="color:var(--success);font-weight:700">It's</td><td class="english">It's cold today</td></tr>
+            <tr><td class="english">We are</td><td class="english" style="color:var(--accent);font-weight:700">We're</td><td class="english">We're students</td></tr>
+            <tr><td class="english">They are</td><td class="english" style="color:var(--accent);font-weight:700">They're</td><td class="english">They're at school</td></tr>
+          </table>
+          <div class="example"><strong>&#128221; Nota:</strong> Ambas formas son correctas. La contracción suena más natural en conversación.</div>
+          <div class="exercises">
+            <h3>Ejercicios  Escribe la contracción</h3>
+            <ol>
+              <li>I am  <input data-answer="i'm" class="short-input" placeholder="contracción"></li>
+              <li>She is  <input data-answer="she's" class="short-input" placeholder="contracción"></li>
+              <li>They are  <input data-answer="they're" class="short-input" placeholder="contracción"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 18: To Be - Negativa -->
+      <section class="slide" data-index="18">
+        <div class="card">
+          <h2><span class="emoji">&#10060;</span> To Be  Forma Negativa</h2>
+          <p>Para hacer negaciones con "to be" simplemente agrega <strong>not</strong> después del verbo. Es muy fácil.</p>
+          <div class="example-box"><strong>Fórmula:</strong> Sujeto + am/is/are + <strong>not</strong> + complemento</div>
+          <table class="vocab-table">
+            <tr><th>Afirmativo</th><th>Negativo</th><th>Contracción</th></tr>
+            <tr><td class="english">I am happy</td><td class="english">I am not happy</td><td class="english">I'm not happy</td></tr>
+            <tr><td class="english">You are tired</td><td class="english">You are not tired</td><td class="english">You aren't tired</td></tr>
+            <tr><td class="english">He is a teacher</td><td class="english">He is not a teacher</td><td class="english">He isn't a teacher</td></tr>
+            <tr><td class="english">She is at home</td><td class="english">She is not at home</td><td class="english">She isn't at home</td></tr>
+            <tr><td class="english">We are students</td><td class="english">We are not students</td><td class="english">We aren't students</td></tr>
+            <tr><td class="english">They are late</td><td class="english">They are not late</td><td class="english">They aren't late</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Nota:</strong> "I am not" NO tiene contracción directa. Se dice "I'm not" (nunca "I amn't").</div>
+          <div class="exercises">
+            <h3>Ejercicios  Haz negativa</h3>
+            <ol>
+              <li>I am tired  I ___ tired  <input data-answer="am not|'m not" class="short-input" placeholder="am not / 'm not"></li>
+              <li>He is a student  He ___ a student  <input data-answer="isn't|is not" class="short-input" placeholder="isn't / is not"></li>
+              <li>They are happy  They ___ happy  <input data-answer="aren't|are not" class="short-input" placeholder="aren't / are not"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 19: To Be - Preguntas -->
+      <section class="slide" data-index="19">
+        <div class="card">
+          <h2><span class="emoji">&#10067;</span> To Be  Preguntas</h2>
+          <p>Para hacer preguntas con "to be" solo <strong>inviertes</strong> el orden del sujeto y el verbo. No necesitas palabras extras.</p>
+          <div class="example-box">
+            <strong>Afirmativo:</strong> You are happy.  <strong>Pregunta:</strong> Are you happy?<br>
+            <strong>Regla:</strong> Am/Is/Are + Sujeto + complemento + ?
+          </div>
+          <table class="vocab-table">
+            <tr><th>Afirmativo</th><th>Pregunta</th><th>Respuesta corta</th></tr>
+            <tr><td class="english">I am tired</td><td class="english">Am I tired?</td><td class="english">Yes, you are / No, you aren't</td></tr>
+            <tr><td class="english">You are a student</td><td class="english">Are you a student?</td><td class="english">Yes, I am / No, I'm not</td></tr>
+            <tr><td class="english">He is a doctor</td><td class="english">Is he a doctor?</td><td class="english">Yes, he is / No, he isn't</td></tr>
+            <tr><td class="english">She is at home</td><td class="english">Is she at home?</td><td class="english">Yes, she is / No, she isn't</td></tr>
+            <tr><td class="english">They are late</td><td class="english">Are they late?</td><td class="english">Yes, they are / No, they aren't</td></tr>
+          </table>
+          <div class="exercises">
+            <h3>Ejercicios  Forma la pregunta</h3>
+            <ol>
+              <li>You are happy  ___ you happy?  <input data-answer="are" class="short-input" placeholder="Am/Is/Are"></li>
+              <li>He is a teacher  ___ he a teacher?  <input data-answer="is" class="short-input" placeholder="Am/Is/Are"></li>
+              <li>They are students  ___ they students?  <input data-answer="are" class="short-input" placeholder="Am/Is/Are"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 20: To Be - Ejercicios integradores -->
+      <section class="slide" data-index="20">
+        <div class="card">
+          <h2><span class="emoji">&#128221;</span> Ejercicios  To Be Completo</h2>
+          <p>Practica todo lo aprendido sobre "to be" (afirmativo, negativo y preguntas):</p>
+          <div class="exercises">
+            <ol>
+              <li>I ___ a student (soy)  <input data-answer="am" class="short-input" placeholder="am/is/are"></li>
+              <li>___ you from Mexico?  <input data-answer="are" class="short-input" placeholder="Am/Is/Are"></li>
+              <li>She ___ at home right now  <input data-answer="is" class="short-input" placeholder="am/is/are"></li>
+              <li>We ___ tired today  <input data-answer="are" class="short-input" placeholder="am/is/are"></li>
+              <li>He ___ a doctor (negativo)  <input data-answer="isn't|is not" class="short-input" placeholder="isn't / is not"></li>
+              <li>Escribe la contracción de "They are": <input data-answer="they're" class="short-input" placeholder="contracción"></li>
+            </ol>
+          </div>
+          <div class="example-box">
+            <strong>&#128161; Mini resumen To Be:</strong><br>
+             I <strong>am</strong> | He/She/It <strong>is</strong> | You/We/They <strong>are</strong><br>
+             Negativo: + <strong>not</strong> (isn't, aren't, I'm not)<br>
+             Pregunta: <strong>Am/Is/Are</strong> + sujeto + ...?
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- ===================== SIMPLE PRESENT ===================== -->
+
+      <!-- Slide 21: Simple Present - Intro -->
+      <section class="slide" data-index="21">
+        <div class="card">
+          <h2><span class="emoji">&#128197;</span> Presente Simple (Simple Present)</h2>
+          <p>El <strong>Presente Simple</strong> es el tiempo verbal más básico y usado en inglés. Describe acciones habituales, rutinas, hechos y verdades.</p>
+          <div class="example-box">
+            <strong>&#128308; Cuándo usarlo:</strong><br>
+            &#9679; Rutinas y hábitos: <em>I wake up at 7am every day.</em><br>
+            &#9679; Hechos y verdades: <em>The sun rises in the east.</em><br>
+            &#9679; Horarios: <em>The class starts at 9am.</em><br>
+            &#9679; Gustos y preferencias: <em>She likes coffee.</em>
+          </div>
+          <div class="example">
+            <strong>&#128221; Ejemplos:</strong><br>
+            I <strong>work</strong> every day.  Yo trabajo todos los días.<br>
+            He <strong>studies</strong> English.  Él estudia inglés.<br>
+            We <strong>live</strong> in Mexico.  Vivimos en México.
+          </div>
+          <div class="tip"><strong>&#128161; Importante:</strong> El Presente Simple describe lo que <em>normalmente</em> ocurre, no lo que está ocurriendo ahora mismo.</div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 22: Simple Present - Conjugacion -->
+      <section class="slide" data-index="22">
+        <div class="card">
+          <h2><span class="emoji">&#128295;</span> Simple Present  Conjugación</h2>
+          <p>La regla más importante: en <strong>3ra persona singular</strong> (He, She, It) el verbo lleva <strong>-s</strong> al final.</p>
+          <table class="vocab-table">
+            <tr><th>Pronombre</th><th>Verbo: work</th><th>Verbo: eat</th><th>Verbo: study</th></tr>
+            <tr><td class="english">I</td><td class="english">work</td><td class="english">eat</td><td class="english">study</td></tr>
+            <tr><td class="english">You</td><td class="english">work</td><td class="english">eat</td><td class="english">study</td></tr>
+            <tr><td class="english" style="color:var(--success);font-weight:700">He</td><td class="english" style="color:var(--success)">work<strong>s</strong></td><td class="english" style="color:var(--success)">eat<strong>s</strong></td><td class="english" style="color:var(--success)">stud<strong>ies</strong></td></tr>
+            <tr><td class="english" style="color:var(--success);font-weight:700">She</td><td class="english" style="color:var(--success)">work<strong>s</strong></td><td class="english" style="color:var(--success)">eat<strong>s</strong></td><td class="english" style="color:var(--success)">stud<strong>ies</strong></td></tr>
+            <tr><td class="english" style="color:var(--success);font-weight:700">It</td><td class="english" style="color:var(--success)">work<strong>s</strong></td><td class="english" style="color:var(--success)">eat<strong>s</strong></td><td class="english" style="color:var(--success)">stud<strong>ies</strong></td></tr>
+            <tr><td class="english">We</td><td class="english">work</td><td class="english">eat</td><td class="english">study</td></tr>
+            <tr><td class="english">They</td><td class="english">work</td><td class="english">eat</td><td class="english">study</td></tr>
+          </table>
+          <div class="tip">
+            <strong>&#128161; Reglas de la -s:</strong><br>
+            &#9679; La mayoría: + <strong>s</strong>  works, eats, runs<br>
+            &#9679; Termina en consonante + y: cambia y  <strong>ies</strong>  study  stud<strong>ies</strong><br>
+            &#9679; Termina en sh, ch, x, o: + <strong>es</strong>  watch  watch<strong>es</strong>, go  go<strong>es</strong>
+          </div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>She ___ (eat) breakfast every day  <input data-answer="eats" class="short-input" placeholder="forma correcta"></li>
+              <li>He ___ (study) at night  <input data-answer="studies" class="short-input" placeholder="forma correcta"></li>
+              <li>They ___ (work) in the morning  <input data-answer="work" class="short-input" placeholder="forma correcta"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 23: Simple Present - Negativa -->
+      <section class="slide" data-index="23">
+        <div class="card">
+          <h2><span class="emoji">&#10060;</span> Simple Present  Forma Negativa</h2>
+          <p>Para negar en Simple Present usamos <strong>don't</strong> o <strong>doesn't</strong> antes del verbo.</p>
+          <div class="example-box">
+            <strong>Regla:</strong><br>
+            I / You / We / They + <strong>don't</strong> + verbo<br>
+            He / She / It + <strong>doesn't</strong> + verbo (el verbo vuelve a su forma base, sin -s)
+          </div>
+          <table class="vocab-table">
+            <tr><th>Afirmativo</th><th>Negativo</th></tr>
+            <tr><td class="english">I work hard</td><td class="english">I <strong>don't</strong> work hard</td></tr>
+            <tr><td class="english">You like coffee</td><td class="english">You <strong>don't</strong> like coffee</td></tr>
+            <tr><td class="english">He works at night</td><td class="english">He <strong>doesn't</strong> work at night</td></tr>
+            <tr><td class="english">She studies English</td><td class="english">She <strong>doesn't</strong> study English</td></tr>
+            <tr><td class="english">They eat meat</td><td class="english">They <strong>don't</strong> eat meat</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Truco:</strong> Con "doesn't" el verbo principal SIN -s: "She doesn't work<strike>s</strike>" &#10008;  "She doesn't work" &#10004;</div>
+          <div class="exercises">
+            <h3>Ejercicios  Haz negativa</h3>
+            <ol>
+              <li>I like coffee  I ___ coffee  <input data-answer="don't like" class="short-input" placeholder="don't/doesn't + verbo"></li>
+              <li>He eats tacos  He ___ tacos  <input data-answer="doesn't eat" class="short-input" placeholder="don't/doesn't + verbo"></li>
+              <li>They study at night  They ___ at night  <input data-answer="don't study" class="short-input" placeholder="don't/doesn't + verbo"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 24: Simple Present - Preguntas -->
+      <section class="slide" data-index="24">
+        <div class="card">
+          <h2><span class="emoji">&#10067;</span> Simple Present — Preguntas con Do / Does</h2>
+          <p>Para hacer preguntas en Simple Present usamos <strong>Do</strong> o <strong>Does</strong> al inicio de la oración.</p>
+          <div class="example-box">
+            <strong>Fórmula:</strong><br>
+            <strong>Do</strong> + I/You/We/They + verbo + ?<br>
+            <strong>Does</strong> + He/She/It + verbo + ?
+          </div>
+          <table class="vocab-table">
+            <tr><th>Oración</th><th>Pregunta</th><th>Respuesta corta</th></tr>
+            <tr><td class="english">You like tacos</td><td class="english"><strong>Do</strong> you like tacos?</td><td class="english">Yes, I do / No, I don't</td></tr>
+            <tr><td class="english">She eats breakfast</td><td class="english"><strong>Does</strong> she eat breakfast?</td><td class="english">Yes, she does / No, she doesn't</td></tr>
+            <tr><td class="english">They study English</td><td class="english"><strong>Do</strong> they study English?</td><td class="english">Yes, they do / No, they don't</td></tr>
+            <tr><td class="english">He works at night</td><td class="english"><strong>Does</strong> he work at night?</td><td class="english">Yes, he does / No, he doesn't</td></tr>
+          </table>
+          <div class="example"><strong>&#128221; Wh- Questions:</strong> What do you eat? (¿Qué comes?) — Where does she live? (¿Dónde vive ella?)</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>___ you like pizza? → <input data-answer="do" class="short-input" placeholder="Do / Does"></li>
+              <li>___ she speak English? → <input data-answer="does" class="short-input" placeholder="Do / Does"></li>
+              <li>___ they live in Mexico? → <input data-answer="do" class="short-input" placeholder="Do / Does"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 25: Adverbios de frecuencia -->
+      <section class="slide" data-index="25">
+        <div class="card">
+          <h2><span class="emoji">&#128337;</span> Adverbios de Frecuencia</h2>
+          <p>Los adverbios de frecuencia se usan mucho con el Presente Simple para indicar <em>con qué frecuencia</em> ocurre algo.</p>
+          <table class="vocab-table">
+            <tr><th>Adverbio</th><th>Español</th><th>Frecuencia</th><th>Ejemplo</th></tr>
+            <tr><td class="english">always</td><td>siempre</td><td>100%</td><td class="english">I always wake up early</td></tr>
+            <tr><td class="english">usually</td><td>generalmente</td><td>80%</td><td class="english">She usually drinks coffee</td></tr>
+            <tr><td class="english">often</td><td>frecuentemente</td><td>60%</td><td class="english">He often goes to the gym</td></tr>
+            <tr><td class="english">sometimes</td><td>a veces</td><td>40%</td><td class="english">We sometimes eat out</td></tr>
+            <tr><td class="english">rarely</td><td>raramente</td><td>20%</td><td class="english">They rarely watch TV</td></tr>
+            <tr><td class="english">never</td><td>nunca</td><td>0%</td><td class="english">I never smoke</td></tr>
+          </table>
+          <div class="tip"><strong>&#128161; Posición:</strong> Los adverbios de frecuencia van <strong>antes del verbo principal</strong>: I <strong>always</strong> study. She <strong>never</strong> eats meat. Pero van <strong>después</strong> del verbo "to be": I am <strong>always</strong> happy.</div>
+          <div class="exercises">
+            <h3>Ejercicios</h3>
+            <ol>
+              <li>I ___ wake up at 7am (siempre) → <input data-answer="always" class="short-input" placeholder="adverbio"></li>
+              <li>She ___ drinks coffee (generalmente) → <input data-answer="usually" class="short-input" placeholder="adverbio"></li>
+              <li>He ___ smokes (nunca) → <input data-answer="never" class="short-input" placeholder="adverbio"></li>
+            </ol>
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 26: Ejercicios Simple Present integrador -->
+      <section class="slide" data-index="26">
+        <div class="card">
+          <h2><span class="emoji">&#128297;</span> Ejercicios — Simple Present Completo</h2>
+          <p>Pon en práctica todo lo aprendido sobre el Presente Simple:</p>
+          <div class="exercises">
+            <ol>
+              <li>She ___ (work) every day → <input data-answer="works" class="short-input" placeholder="verbo correcto"></li>
+              <li>___ he study at night? → <input data-answer="does" class="short-input" placeholder="Do / Does"></li>
+              <li>I ___ coffee (no me gusta) → <input data-answer="don't like" class="short-input" placeholder="don't/doesn't + like"></li>
+              <li>They ___ English (no estudian) → <input data-answer="don't study" class="short-input" placeholder="don't/doesn't + study"></li>
+              <li>She ___ (go) to school on Mondays → <input data-answer="goes" class="short-input" placeholder="forma correcta"></li>
+              <li>___ you speak English? → <input data-answer="do" class="short-input" placeholder="Do / Does"></li>
+            </ol>
+          </div>
+          <div class="example-box">
+            <strong>&#128161; Mini resumen Simple Present:</strong><br>
+            ✔ He/She/It → verbo + <strong>s/es/ies</strong><br>
+            ✔ Negativo: <strong>don't / doesn't</strong> + verbo base<br>
+            ✔ Pregunta: <strong>Do / Does</strong> + sujeto + verbo base + ?<br>
+            ✔ Frecuencia: always, usually, often, sometimes, never
+          </div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 27: Mini conversacion -->
+      <section class="slide" data-index="27">
+        <div class="card">
+          <h2><span class="emoji">&#128483;</span> Mini Conversación</h2>
+          <p>Lee el diálogo y practica en voz alta:</p>
+          <table class="vocab-table">
+            <tr><th>&#127978; Teacher</th><th>&#128100; Student</th></tr>
+            <tr><td>What is your name?</td><td>My name is ___.</td></tr>
+            <tr><td>Where are you from?</td><td>I am from ___.</td></tr>
+            <tr><td>How are you?</td><td>I am fine / tired / happy.</td></tr>
+            <tr><td>Do you like English?</td><td>Yes, I do! / No, I don't.</td></tr>
+            <tr><td>Do you study every day?</td><td>Yes, I always / usually study.</td></tr>
+            <tr><td>Are you a student?</td><td>Yes, I am. / No, I'm not.</td></tr>
+          </table>
+          <div class="tip"><strong>&#127908; Practica:</strong> Repite estas preguntas y respuestas en voz alta. Cuanto más hables, más rápido aprenderás.</div>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 28: Resumen -->
+      <section class="slide" data-index="28">
+        <div class="card">
+          <h2><span class="emoji">&#128218;</span> Resumen de la Clase</h2>
+          <p>¡Excelente trabajo! Esto es lo que aprendiste hoy:</p>
+          <ul class="bullets">
+            <li><strong>9 tipos de palabras:</strong> Noun, Verb, Adjective, Adverb, Pronoun, Preposition, Conjunction, Interjection, Article</li>
+            <li><strong>Estructura:</strong> Sujeto + Verbo + Complemento (siempre)</li>
+            <li><strong>Artículos:</strong> a (consonante), an (vocal), the (específico)</li>
+            <li><strong>To Be:</strong> I am, You are, He/She/It is, We/They are — con negativo e interrogativo</li>
+            <li><strong>Simple Present:</strong> Hábitos y rutinas — regla -s en He/She/It</li>
+            <li><strong>Negativo:</strong> don't / doesn't + verbo base</li>
+            <li><strong>Preguntas:</strong> Do / Does + sujeto + verbo + ?</li>
+            <li><strong>Frecuencia:</strong> always / usually / sometimes / never</li>
+          </ul>
+          <div class="actions"><button class="btn" data-action="prev">&#8592; Atrás</button><button class="btn" data-action="next">Siguiente &#8594;</button></div>
+        </div>
+      </section>
+
+      <!-- Slide 29: Tarea y cierre -->
+      <section class="slide" data-index="29">
+        <div class="card portada-card">
+          <div class="portada-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+          </div>
+          <h2>&#127775; ¡Clase Completada!</h2>
+          <p class="lead">&#127891; Tarea para la próxima clase:</p>
+          <ul class="bullets" style="text-align:left;max-width:500px;margin:16px auto">
+            <li>Escribe 5 oraciones con "to be" (afirmativo y negativo)</li>
+            <li>Escribe 5 oraciones con Simple Present sobre tu rutina</li>
+            <li>Crea 5 preguntas con Do/Does y respóndelas</li>
+            <li>Aprende 10 verbos nuevos de la lista de verbos (PDF)</li>
+          </ul>
+          <a class="btn btn-accent" href="lista-verbo.pdf" target="_blank">&#128196; Lista de Verbos (PDF)</a>
+          <div class="actions" style="margin-top:16px"><button class="btn" data-action="prev">&#8592; Atrás</button><a class="btn" href="#">&#128256; Volver al inicio</a></div>
+        </div>
+      </section>
+
+    </main>
+
+    <nav class="controls">
+      <button id="prev">&#8592;</button>
+      <div id="progress">1 / 29</div>
+      <button id="next">&#8594;</button>
+    </nav>
+    <footer class="foot">Diseño interactivo &bull; Inglés desde cero &bull; Español como guía</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
