@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Vista del Profesor — Clase 1 de Inglés</title>
+  <title>Vista del Profesor — Curso de Inglés</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -124,14 +124,14 @@
   <div class="container">
     <div class="header">
       <h1>👨‍🏫 Vista del Profesor</h1>
-      <p>Respuestas guardadas de los estudiantes — Clase 1 de Inglés</p>
+      <p>Respuestas guardadas de los estudiantes — Curso de Inglés (unidades) y Clase 1</p>
     </div>
 
     <div class="controls">
       <button id="refresh" class="btn">🔄 Refrescar</button>
       <button id="export" class="btn btn-secondary">📥 Exportar JSON</button>
       <button id="clear" class="btn btn-danger">🗑️ Borrar todo</button>
-      <a href="index.html" class="btn">← Volver a la clase</a>
+      <a href="index.html" class="btn">← Volver al curso</a>
     </div>
 
     <div id="content"></div>
@@ -145,15 +145,60 @@
       catch(e) { return {}; }
     }
     
+    const KEY_CURSO = 'curso_answers_v1';
+    function loadCurso() {
+      try { return JSON.parse(localStorage.getItem(KEY_CURSO) || '{}'); }
+      catch(e) { return {}; }
+    }
+    function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+    function renderCurso(c) {
+      const store = loadCurso();
+      const units = store.units || {};
+      const ids = Object.keys(units);
+      const head = document.createElement('div');
+      head.className = 'box';
+      if (!ids.length) {
+        head.innerHTML = '<h2>📚 Curso (unidades)</h2><p style="color:#64748b">Todavía no hay respuestas guardadas en las unidades del curso.</p>';
+        c.appendChild(head); return;
+      }
+      let totalOk = 0, total = 0;
+      ids.forEach(id => Object.values(units[id].questions || {}).forEach(q => { total++; if (q.ok) totalOk++; }));
+      head.innerHTML = `<h2>📚 Curso (unidades)</h2><p style="color:#64748b">${totalOk} correctas de ${total} respondidas · última actualización: ${store.updatedAt ? new Date(store.updatedAt).toLocaleString('es-MX') : '—'}</p>`;
+      c.appendChild(head);
+      ids.sort().forEach(id => {
+        const u = units[id];
+        const qs = Object.keys(u.questions || {});
+        const ok = qs.filter(k => u.questions[k].ok).length;
+        const el = document.createElement('div');
+        el.className = 'box';
+        el.innerHTML = `<h2>📘 Unidad <code>${esc(id)}</code> — ${ok}/${qs.length} correctas <a href="unidad.html?u=${encodeURIComponent(id)}" style="font-size:.8rem;margin-left:8px">abrir</a></h2>`;
+        const table = document.createElement('table');
+        table.innerHTML = '<thead><tr><th style="width:90px">ID</th><th>Pregunta</th><th>Respuesta</th><th style="width:70px">OK</th><th style="width:150px">Actualizado</th></tr></thead>';
+        const tbody = document.createElement('tbody');
+        qs.forEach(qid => {
+          const q = u.questions[qid];
+          const tr = document.createElement('tr');
+          tr.innerHTML = `<td><code>${esc(qid)}</code></td><td style="font-size:.85rem;color:#475569">${esc(q.pregunta || '')}</td><td><div class="answer-text">${esc(q.answer || '')}</div></td><td style="text-align:center">${q.ok ? '✅' : '❌'}</td><td>${q.updatedAt ? new Date(q.updatedAt).toLocaleString('es-MX') : '—'}</td>`;
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+        el.appendChild(table);
+        c.appendChild(el);
+      });
+    }
+
     function render() {
       const store = load();
       const c = document.getElementById('content');
       c.innerHTML = '';
+      renderCurso(c);
+      const h = document.createElement('div'); h.className = 'box'; h.innerHTML = '<h2>🎓 Clase 1 (presentación)</h2>'; c.appendChild(h);
       
       if (!store.slides || Object.keys(store.slides).length === 0) {
-        c.innerHTML = `
+        c.innerHTML += `
           <div class="box empty-state">
-            <h3>📭 No hay respuestas registradas</h3>
+            <h3>📭 No hay respuestas de la Clase 1</h3>
             <p>Las respuestas de los estudiantes aparecerán aquí cuando completen los ejercicios.</p>
           </div>
         `;
@@ -212,17 +257,18 @@
     document.getElementById('clear').addEventListener('click', () => {
       if (confirm('¿Seguro que deseas borrar TODAS las respuestas guardadas?')) {
         localStorage.removeItem(KEY);
+        localStorage.removeItem(KEY_CURSO);
         render();
       }
     });
     
     document.getElementById('export').addEventListener('click', () => {
-      const data = localStorage.getItem(KEY) || '{}';
+      const data = JSON.stringify({ clase1: JSON.parse(localStorage.getItem(KEY) || '{}'), curso: JSON.parse(localStorage.getItem(KEY_CURSO) || '{}') }, null, 2);
       const blob = new Blob([data], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'respuestas-clase1-' + new Date().toISOString().split('T')[0] + '.json';
+      a.download = 'respuestas-curso-ingles-' + new Date().toISOString().split('T')[0] + '.json';
       a.click();
       URL.revokeObjectURL(url);
     });

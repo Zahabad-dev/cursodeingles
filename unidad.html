@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unidad — Curso de Inglés</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <div class="app">
+    <main id="unidad" class="unidad"></main>
+  </div>
+
+  <script src="data/etapas.js"></script>
+  <script src="data/fundamentos.js"></script>
+  <script src="data/unidades-01-10.js"></script>
+  <script src="data/unidades-11-20.js"></script>
+  <script src="data/unidades-21-30.js"></script>
+  <script src="data/unidades-31-40.js"></script>
+  <script src="data/unidades-41-50.js"></script>
+  <script src="engine.js"></script>
+  <script>
+    const id = new URLSearchParams(location.search).get('u') || 'f1';
+    CURSO.renderUnit(document.getElementById('unidad'), id);
+  </script>
+</body>
+</html>
